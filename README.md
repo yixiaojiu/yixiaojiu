@@ -12,7 +12,7 @@
 
 - Here is my 📸 [Dress Gallery](https://note.yixiaojiu.top/docs/record/show-window/dressing).
 
-The one on the right is named ゆいじゅ（悠酱）, and she'll do things for me in the virtual world.
+The one on the right is named 「雨澤悠乃」, and she'll do things for me in the virtual world.
 
 Here is the QQ group [1083608109](https://qm.qq.com/q/dQkk5GEBY6).
 
