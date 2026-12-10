@@ -23,12 +23,13 @@ Here is the QQ group [1083608109](https://qm.qq.com/q/dQkk5GEBY6).
 <!--START_SECTION:waka-->
 
 ```txt
-From: 28 November 2026 - To: 05 December 2026
+From: 02 December 2026 - To: 09 December 2026
 
-Other        4 hrs 49 mins         █████████░░░░░░░░░░░░░░░░   35.64 %
-TypeScript   4 hrs 42 mins         ████████▓░░░░░░░░░░░░░░░░   34.75 %
-Markdown     3 hrs 28 mins         ██████▒░░░░░░░░░░░░░░░░░░   25.64 %
-Text         32 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 %
+TypeScript   2 hrs 55 mins         ███████▓░░░░░░░░░░░░░░░░░   31.31 %
+Markdown     2 hrs 16 mins         ██████░░░░░░░░░░░░░░░░░░░   24.38 %
+Other        1 hr 46 mins          ████▓░░░░░░░░░░░░░░░░░░░░   19.04 %
+JSON         54 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.71 %
+JavaScript   49 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.88 %
 ```
 
 <!--END_SECTION:waka-->
